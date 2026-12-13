@@ -78,6 +78,11 @@ export default function RootLayout({
       <head>
         <meta name="viewport" content="initial-scale=1, width=device-width" />
         <script
+          src="https://analytics.ahrefs.com/analytics.js"
+          data-key="TwrbAbOhi6gXyfhYzuEhoA"
+          async
+        />
+        <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }}
         />
